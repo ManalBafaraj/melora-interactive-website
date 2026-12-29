@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/images/brand/melora-logo.svg" alt="MELORA — Made to Melt" width="420">
+</p>
+
 # MELORA — صُنعت لتذوب
 
 **تجربة تفاعلية فاخرة لعشاق الشوكولاتة** · مشروع تجارة إلكترونية مفاهيمي ضمن ملف أعمال منال بافراج.
