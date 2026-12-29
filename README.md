@@ -61,7 +61,7 @@ npm run dev
 
 ## حقوق المشروع
 
-**تصميم وتطوير منال بافراج (diff by Manal)**  
+**تصميم وتطوير منال بافرج (diff by Manal)**  
 [GitHub: ManalBafaraj](https://github.com/ManalBafaraj) · [Portfolio](https://portfoliosite-ashen-psi.vercel.app/)\n\n---\n\n# MELORA — Made to Melt.
 
 **An interactive luxury chocolate experience** · A conceptual e-commerce portfolio project by Manal Bafaraj.
