@@ -56,11 +56,11 @@ export default function OurStory() {
           <div className="os-copy">
             <p className="os-label">Our Story</p>
             <h2 id="os-title" className="os-heading">
-              <span className="os-heading-line"><span>Every piece</span></span>{" "}
-              <span className="os-heading-line"><span>has a story.</span></span>
+              <span className="os-heading-line"><span>It started with a</span></span>{" "}
+              <span className="os-heading-line"><span>coffee break.</span></span>
             </h2>
             <p className="os-description">
-              MELORA was imagined for those who believe the finest pleasures are found in the smallest moments. Inspired by the richness of cocoa and the harmony of delicate flavors, every piece is an invitation to slow down and indulge.
+              MELORA began at a small kitchen table, with a cup of coffee and a bar of dark chocolate. One square melted slowly, and the afternoon slowed down with it. We wanted to make chocolate for that kind of pause, so we started with rich cocoa, then added pistachio, hazelnut and salted caramel.
             </p>
           </div>
         </div>
@@ -78,8 +78,8 @@ export default function OurStory() {
       </div>
       <div className="os-finale">
         <p className="os-signoff">
-          <span className="os-signoff-line"><span>Crafted with intention.</span></span>
-          <span className="os-signoff-line"><span>Savored in every moment.</span></span>
+          <span className="os-signoff-line"><span>Rich cocoa, pistachio, hazelnut and salted caramel.</span></span>
+          <span className="os-signoff-line"><span>Single bars, a tasting box and a gift collection.</span></span>
         </p>
       </div>
     </section>

@@ -107,7 +107,7 @@ The hero uses custom WebGL in `hero-motion.js`. **Three.js and React Three Fiber
 ## Visual Identity
 
 - **Brand:** MELORA · **Tagline:** Made to Melt.
-- **Concept:** A calm, sensory pause built around fine chocolate, considered presentation, and small moments of indulgence.
+- **Concept:** A quiet sensory pause shaped by cocoa, considered presentation, and the balance of four signature flavors.
 - **Direction:** Deep espresso, warm copper, cream typography, realistic product photography, and restrained motion.
 - **Logo:** Ivory MELORA wordmark with a subtle copper-gold accent on the curved stroke of M.
 - **Palette:** Espresso `#24140F`, Cocoa `#58321F`, Copper `#BE8550`, Cream `#F3E4CD`. Flavor scenes also use `#21110D`, `#202416`, `#321B13`, and `#392312`.

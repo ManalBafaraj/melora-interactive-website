@@ -106,7 +106,6 @@ export function Landing() {
         <nav aria-label="Mobile navigation">
           {links.map(([title, id], index) => <a key={id} href={`#${id}`} onClick={event => navigate(event, title, id)}><span className="menu-index">0{index + 1}</span>{title}</a>)}
         </nav>
-        <p className="menu-signoff">Every bite, a moment.</p>
       </dialog>
 
       <main id="main">

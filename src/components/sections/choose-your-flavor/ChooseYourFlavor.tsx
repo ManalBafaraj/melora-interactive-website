@@ -7,7 +7,7 @@ import "./choose-your-flavor.css";
 const flavors = [
   {
     name: "Dark Chocolate",
-    description: "Deep, rich and beautifully intense.",
+    description: "Deep, rich and intense.",
     image: "/images/hero/dark-open.webp",
     background: "#21110D",
     spotlight: "#613B26",
@@ -16,7 +16,7 @@ const flavors = [
   },
   {
     name: "Pistachio",
-    description: "Delicate nuttiness with an irresistible richness.",
+    description: "Rich, with a light pistachio flavor.",
     image: "/images/hero/pistachio-open.webp",
     background: "#202416",
     spotlight: "#687346",
@@ -25,7 +25,7 @@ const flavors = [
   },
   {
     name: "Hazelnut",
-    description: "Smooth chocolate meets a warm, nutty indulgence.",
+    description: "Smooth chocolate with warm, nutty hazelnut.",
     image: "/images/hero/hazelnut-open.webp",
     background: "#321B13",
     spotlight: "#925D3D",
@@ -34,7 +34,7 @@ const flavors = [
   },
   {
     name: "Salted Caramel",
-    description: "A delicate balance of sweetness and salt.",
+    description: "Sweet caramel balanced with salt.",
     image: "/images/hero/caramel-open.webp",
     background: "#392312",
     spotlight: "#BC8545",

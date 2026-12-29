@@ -49,8 +49,8 @@ export default function UnwrapExperience() {
         <div className="ux-inner">
           <div className="ux-copy">
             <span className="ux-kicker">The MELORA Experience</span>
-            <h2 id="ux-heading">Some things are better together.</h2>
-            <p>Good chocolate. Fine coffee. A moment of your own.</p>
+            <h2 id="ux-heading">Chocolate and coffee.</h2>
+            <p>Take a break with a piece and a good cup.</p>
           </div>
           <div className="ux-stage" role="img" aria-label="Ivory MELORA Tasting Box opening to reveal four chocolates beside a cup of coffee">
             <div className="ux-light" aria-hidden="true" />
