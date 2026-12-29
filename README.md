@@ -2,7 +2,7 @@
 
 **تجربة تفاعلية فاخرة لعشاق الشوكولاتة** · مشروع تجارة إلكترونية مفاهيمي ضمن ملف أعمال منال بافراج.
 
-> **المعاينة المباشرة:** النشر قيد التجهيز، وسيُضاف رابط Vercel بعد إتمامه.
+> **المعاينة المباشرة:** https://melora-interactive-website.vercel.app
 
 ## نبذة
 
@@ -68,7 +68,7 @@ npm run dev
 
 [GitHub: ManalBafaraj](https://github.com/ManalBafaraj) · [Portfolio](https://portfoliosite-ashen-psi.vercel.app/)
 
-> **Live demo:** Deployment is pending. The Vercel URL will be added after publishing.
+> **Live demo:** https://melora-interactive-website.vercel.app
 
 ## Overview
 
