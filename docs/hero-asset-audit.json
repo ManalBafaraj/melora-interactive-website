@@ -1,0 +1,147 @@
+[
+  {
+    "source": "Melora image\\لوح شوكولاتة داكنة فاخر بقضمة.png",
+    "output": "public\\images\\hero\\dark-open.webp",
+    "region": null,
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "a10169b9797ee7c0ac4a62e54d5f8f8e09a23a1fe67b75a32317bb91d6c21a08",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  },
+  {
+    "source": "Melora image\\ألواح شوكولاتة ميلورا بثلاث نكهات.png",
+    "output": "public\\images\\hero\\pistachio-open.webp",
+    "region": {
+      "left": 0,
+      "top": 0,
+      "width": 512,
+      "height": 1024
+    },
+    "width": 512,
+    "height": 1024,
+    "sourceSha256": "bbeaf7cc6ed60066302a7ded1805b255fa6cc01f44b64eab76bccc7e2fe8a115",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  },
+  {
+    "source": "Melora image\\ألواح شوكولاتة ميلورا بثلاث نكهات.png",
+    "output": "public\\images\\hero\\hazelnut-open.webp",
+    "region": {
+      "left": 512,
+      "top": 0,
+      "width": 512,
+      "height": 1024
+    },
+    "width": 512,
+    "height": 1024,
+    "sourceSha256": "bbeaf7cc6ed60066302a7ded1805b255fa6cc01f44b64eab76bccc7e2fe8a115",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  },
+  {
+    "source": "Melora image\\ألواح شوكولاتة ميلورا بثلاث نكهات.png",
+    "output": "public\\images\\hero\\caramel-open.webp",
+    "region": {
+      "left": 1024,
+      "top": 0,
+      "width": 512,
+      "height": 1024
+    },
+    "width": 512,
+    "height": 1024,
+    "sourceSha256": "bbeaf7cc6ed60066302a7ded1805b255fa6cc01f44b64eab76bccc7e2fe8a115",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  },
+  {
+    "source": "Melora image\\عناصر شوكولاتة ومكسرات فاخرة.png",
+    "output": "public\\images\\hero\\chocolate-bite.webp",
+    "region": {
+      "left": 0,
+      "top": 0,
+      "width": 530,
+      "height": 520
+    },
+    "width": 530,
+    "height": 520,
+    "sourceSha256": "c6e3912b437f29a2be4c1da7b62dd893ecd4f39eeda76109acdab3d8267391b2",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  },
+  {
+    "source": "Melora image\\عناصر شوكولاتة ومكسرات فاخرة.png",
+    "output": "public\\images\\hero\\chocolate-shard.webp",
+    "region": {
+      "left": 530,
+      "top": 0,
+      "width": 530,
+      "height": 520
+    },
+    "width": 530,
+    "height": 520,
+    "sourceSha256": "c6e3912b437f29a2be4c1da7b62dd893ecd4f39eeda76109acdab3d8267391b2",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  },
+  {
+    "source": "Melora image\\عناصر شوكولاتة ومكسرات فاخرة.png",
+    "output": "public\\images\\hero\\chocolate-crumbs.webp",
+    "region": {
+      "left": 1060,
+      "top": 0,
+      "width": 476,
+      "height": 520
+    },
+    "width": 476,
+    "height": 520,
+    "sourceSha256": "c6e3912b437f29a2be4c1da7b62dd893ecd4f39eeda76109acdab3d8267391b2",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  },
+  {
+    "source": "Melora image\\عناصر شوكولاتة ومكسرات فاخرة.png",
+    "output": "public\\images\\hero\\pistachio.webp",
+    "region": {
+      "left": 0,
+      "top": 520,
+      "width": 512,
+      "height": 504
+    },
+    "width": 512,
+    "height": 504,
+    "sourceSha256": "c6e3912b437f29a2be4c1da7b62dd893ecd4f39eeda76109acdab3d8267391b2",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  },
+  {
+    "source": "Melora image\\عناصر شوكولاتة ومكسرات فاخرة.png",
+    "output": "public\\images\\hero\\pistachio-shell.webp",
+    "region": {
+      "left": 512,
+      "top": 520,
+      "width": 512,
+      "height": 504
+    },
+    "width": 512,
+    "height": 504,
+    "sourceSha256": "c6e3912b437f29a2be4c1da7b62dd893ecd4f39eeda76109acdab3d8267391b2",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  },
+  {
+    "source": "Melora image\\عناصر شوكولاتة ومكسرات فاخرة.png",
+    "output": "public\\images\\hero\\hazelnuts.webp",
+    "region": {
+      "left": 1024,
+      "top": 520,
+      "width": 512,
+      "height": 504
+    },
+    "width": 512,
+    "height": 504,
+    "sourceSha256": "c6e3912b437f29a2be4c1da7b62dd893ecd4f39eeda76109acdab3d8267391b2",
+    "sourceUnchanged": true,
+    "hasAlpha": true
+  }
+]

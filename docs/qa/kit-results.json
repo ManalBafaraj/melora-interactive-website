@@ -1,0 +1,257 @@
+{
+  "checks": [
+    {
+      "label": "desktop: title and original logo",
+      "passed": true
+    },
+    {
+      "label": "desktop: product loaded and fully visible",
+      "passed": true
+    },
+    {
+      "label": "desktop: no heading/product overlap",
+      "passed": true
+    },
+    {
+      "label": "desktop: text below navigation",
+      "passed": true
+    },
+    {
+      "label": "desktop: no horizontal scroll",
+      "passed": true
+    },
+    {
+      "label": "desktop: live WebGL silk",
+      "passed": true
+    },
+    {
+      "label": "desktop: navigation breakpoint",
+      "passed": true
+    },
+    {
+      "label": "desktop: no browser errors",
+      "passed": true
+    },
+    {
+      "label": "desktop: pointer depth motion",
+      "passed": true
+    },
+    {
+      "label": "desktop: Explore feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "desktop: Story feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "wide: title and original logo",
+      "passed": true
+    },
+    {
+      "label": "wide: product loaded and fully visible",
+      "passed": true
+    },
+    {
+      "label": "wide: no heading/product overlap",
+      "passed": true
+    },
+    {
+      "label": "wide: text below navigation",
+      "passed": true
+    },
+    {
+      "label": "wide: no horizontal scroll",
+      "passed": true
+    },
+    {
+      "label": "wide: live WebGL silk",
+      "passed": true
+    },
+    {
+      "label": "wide: navigation breakpoint",
+      "passed": true
+    },
+    {
+      "label": "wide: no browser errors",
+      "passed": true
+    },
+    {
+      "label": "wide: Explore feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "wide: Story feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "medium: title and original logo",
+      "passed": true
+    },
+    {
+      "label": "medium: product loaded and fully visible",
+      "passed": true
+    },
+    {
+      "label": "medium: no heading/product overlap",
+      "passed": true
+    },
+    {
+      "label": "medium: text below navigation",
+      "passed": true
+    },
+    {
+      "label": "medium: no horizontal scroll",
+      "passed": true
+    },
+    {
+      "label": "medium: live WebGL silk",
+      "passed": true
+    },
+    {
+      "label": "medium: navigation breakpoint",
+      "passed": true
+    },
+    {
+      "label": "medium: no browser errors",
+      "passed": true
+    },
+    {
+      "label": "medium: Explore feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "medium: Story feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "tablet: title and original logo",
+      "passed": true
+    },
+    {
+      "label": "tablet: product loaded and fully visible",
+      "passed": true
+    },
+    {
+      "label": "tablet: no heading/product overlap",
+      "passed": true
+    },
+    {
+      "label": "tablet: text below navigation",
+      "passed": true
+    },
+    {
+      "label": "tablet: no horizontal scroll",
+      "passed": true
+    },
+    {
+      "label": "tablet: live WebGL silk",
+      "passed": true
+    },
+    {
+      "label": "tablet: navigation breakpoint",
+      "passed": true
+    },
+    {
+      "label": "tablet: no browser errors",
+      "passed": true
+    },
+    {
+      "label": "tablet: Explore feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "tablet: Story feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "mobile: title and original logo",
+      "passed": true
+    },
+    {
+      "label": "mobile: product loaded and fully visible",
+      "passed": true
+    },
+    {
+      "label": "mobile: no heading/product overlap",
+      "passed": true
+    },
+    {
+      "label": "mobile: text below navigation",
+      "passed": true
+    },
+    {
+      "label": "mobile: no horizontal scroll",
+      "passed": true
+    },
+    {
+      "label": "mobile: live WebGL silk",
+      "passed": true
+    },
+    {
+      "label": "mobile: navigation breakpoint",
+      "passed": true
+    },
+    {
+      "label": "mobile: no browser errors",
+      "passed": true
+    },
+    {
+      "label": "mobile: Explore feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "mobile: Story feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: title and original logo",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: product loaded and fully visible",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: no heading/product overlap",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: text below navigation",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: no horizontal scroll",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: live WebGL silk",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: navigation breakpoint",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: no browser errors",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: Explore feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "small-mobile: Story feedback while section is pending",
+      "passed": true
+    },
+    {
+      "label": "reduced motion: animation disabled",
+      "passed": true
+    },
+    {
+      "label": "WebGL fallback remains visible",
+      "passed": true
+    }
+  ],
+  "failures": []
+}

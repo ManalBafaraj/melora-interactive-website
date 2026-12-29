@@ -1,0 +1,640 @@
+/* Scoped to the MELORA Hero. Preserves fixed navigation and locally hosted fonts. */
+.melora-hero {
+  --mh-espresso-deep: #150905;
+  --mh-espresso: #24140f;
+  --mh-cocoa: #58321f;
+  --mh-copper: #be8550;
+  --mh-champagne: #c5a17c;
+  --mh-cream: #f3e4cd;
+  --mh-serif: var(--font-cormorant, var(--font-cormorant-garamond, 'Cormorant Garamond', Georgia, serif));
+  --mh-sans: var(--font-manrope, 'Manrope', sans-serif);
+  --mh-nav-height: 112px;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: max(680px, 100svh);
+  display: grid;
+  align-items: center;
+  padding: calc(var(--mh-nav-height) + 24px) clamp(28px, 6vw, 112px) 96px;
+  box-sizing: border-box;
+  color: var(--mh-cream);
+  background: var(--mh-espresso-deep);
+}
+
+/* Deep velvety espresso base with warm cocoa studio pool behind the bar */
+.mh-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 46% 58% at 70% 52%, rgba(114, 58, 30, 0.56) 0%, rgba(56, 26, 15, 0.32) 48%, transparent 78%),
+    radial-gradient(ellipse 30% 34% at 48% 82%, rgba(128, 66, 34, 0.28) 0%, transparent 76%),
+    radial-gradient(ellipse 34% 40% at 92% 18%, rgba(92, 48, 26, 0.26) 0%, transparent 74%),
+    radial-gradient(ellipse 48% 60% at 14% 48%, rgba(16, 7, 4, 0.85) 0%, transparent 78%),
+    linear-gradient(125deg, #160a06 0%, #24140f 46%, #1c0e08 100%);
+}
+
+/* Soft breathing studio warmth behind the chocolate bar */
+.mh-glow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 26% 38% at 69% 46%, rgba(198, 128, 74, 0.16), transparent 76%),
+    radial-gradient(ellipse 22% 24% at 80% 64%, rgba(176, 102, 56, 0.11), transparent 82%);
+  animation: mh-breathe 9s ease-in-out infinite alternate;
+}
+
+/* Subtle photographic grain overlay */
+.mh-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 240px 240px;
+}
+
+/* Outer cinema vignette */
+.melora-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 82% 84% at 58% 50%, transparent 48%, rgba(9, 3, 1, 0.52) 100%),
+    linear-gradient(to bottom, rgba(16, 7, 4, 0.42) 0%, transparent 18%, transparent 84%, rgba(16, 7, 4, 0.55) 100%);
+}
+
+/* Full-bleed stage: silk spans entire hero viewport cleanly on all devices */
+.mh-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.mh-silk,
+.mh-silk-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.mh-silk-fallback {
+  background: url('/images/hero/champagne-silk-bg.webp') center / cover no-repeat;
+  opacity: 1;
+}
+
+.mh-stage[data-silk='webgl'] .mh-silk-fallback {
+  display: none;
+}
+
+/* Unified subtle top header vignette — keeps nav & shopping bag legible with no dark spot */
+.mh-silk-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(16, 7, 4, 0.42) 0%, rgba(16, 7, 4, 0.14) 11%, transparent 24%);
+}
+
+/* Dedicated product composition box inside the full-bleed stage */
+.mh-product-stage {
+  position: absolute;
+  top: calc(var(--mh-nav-height) - 8px);
+  bottom: 18px;
+  left: 44%;
+  right: 0;
+  pointer-events: none;
+}
+
+.mh-object {
+  position: absolute;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  transform:
+    translate(calc(-50% + var(--mx, 0px)), calc(-50% + var(--my, 0px)))
+    rotate(calc(var(--angle, 0deg) + var(--mr, 0deg)));
+  transform-origin: center;
+  will-change: transform;
+}
+
+.mh-product {
+  left: 47%;
+  top: 47%;
+  height: 91%;
+  width: auto;
+  max-width: 56%;
+  --angle: 15deg;
+  z-index: 3;
+  filter:
+    drop-shadow(-18px 34px 28px rgba(8, 3, 1, 0.72))
+    drop-shadow(10px 18px 22px rgba(10, 4, 2, 0.50))
+    drop-shadow(-4px -6px 14px rgba(215, 146, 88, 0.12));
+}
+
+.mh-product-shadow {
+  position: absolute;
+  z-index: 1;
+  width: 44%;
+  height: 11%;
+  left: 24%;
+  top: 84%;
+  transform: rotate(-12deg);
+  border-radius: 50%;
+  background: #0d0502;
+  filter: blur(28px);
+  opacity: 0.65;
+}
+
+.mh-detail {
+  z-index: 2;
+  filter:
+    drop-shadow(-8px 14px 12px rgba(9, 3, 1, 0.68))
+    drop-shadow(4px 6px 8px rgba(12, 4, 2, 0.45))
+    drop-shadow(-2px -3px 8px rgba(218, 152, 92, 0.12));
+}
+
+.mh-square-one { left: 16%; top: 30%; width: 14.5%; --angle: -16deg; z-index: 4; }
+.mh-shard-one { left: 13%; top: 57%; width: 7.2%; --angle: 28deg; z-index: 4; }
+.mh-pistachio-one { left: 4%; top: 79%; width: 12.2%; --angle: -20deg; z-index: 4; }
+.mh-hazelnuts-one { left: 81%; top: 47%; width: 11.2%; --angle: 8deg; z-index: 4; }
+.mh-square-two { left: 76%; top: 78%; width: 12.6%; --angle: 22deg; z-index: 4; }
+.mh-crumbs-one { left: 22%; top: 43%; width: 4.2%; --angle: 6deg; z-index: 4; }
+.mh-crumbs-two { left: 66%; top: 88%; width: 5.2%; --angle: -15deg; z-index: 4; }
+
+/* Copy block */
+.mh-copy {
+  position: relative;
+  z-index: 3;
+  width: min(44vw, 610px);
+  align-self: center;
+  padding-bottom: 12px;
+}
+
+.mh-copy h1 {
+  font-family: var(--mh-serif);
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(68px, 7.1vw, 128px);
+  line-height: 0.94;
+  letter-spacing: -0.044em;
+  margin: 0;
+  white-space: nowrap;
+  color: var(--mh-cream);
+  text-shadow: 0 12px 36px rgba(10, 4, 2, 0.36);
+}
+
+.mh-copy h1 br {
+  display: none;
+}
+
+.mh-copy h1 em {
+  font-style: italic;
+  font-weight: 400;
+  display: inline-block;
+  letter-spacing: -0.055em;
+  transform: translateX(0.025em);
+}
+
+.mh-copy h1 span {
+  color: var(--mh-copper);
+}
+
+.mh-tagline {
+  font-family: var(--mh-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(27px, 2.75vw, 44px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: clamp(22px, 3.2vh, 36px) 0 0;
+  color: rgba(243, 228, 205, 0.94);
+}
+
+.mh-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  min-height: 48px;
+  padding: 0 36px;
+  margin-top: clamp(30px, 5vh, 52px);
+  border-radius: 2px;
+  border: 1px solid rgba(221, 187, 150, 0.52);
+  background: linear-gradient(135deg, #d3a06a 0%, #be8550 52%, #a87140 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(243, 228, 205, 0.42),
+    0 10px 26px rgba(10, 4, 2, 0.42);
+  font-family: var(--mh-sans);
+  font-weight: 400;
+  font-size: 11.5px;
+  line-height: 1;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #1b0c07;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.35s cubic-bezier(0.22, 0.7, 0.2, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 0.7, 0.2, 1),
+    border-color 0.35s ease,
+    filter 0.35s ease;
+}
+
+/* Soft brushed-gold light sheen sweeping across on hover */
+.mh-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(243, 228, 205, 0.42) 50%,
+    transparent 80%
+  );
+  transform: translateX(-110%);
+  transition: transform 0.75s cubic-bezier(0.22, 0.7, 0.2, 1);
+  pointer-events: none;
+}
+
+.mh-cta-label {
+  position: relative;
+  z-index: 1;
+}
+
+.mh-cta:hover {
+  transform: translateY(-2px);
+  border-color: rgba(243, 228, 205, 0.82);
+  filter: brightness(1.06);
+  box-shadow:
+    inset 0 1px 0 rgba(243, 228, 205, 0.6),
+    0 14px 32px rgba(190, 133, 80, 0.28),
+    0 6px 14px rgba(10, 4, 2, 0.45);
+}
+
+.mh-cta:hover::before,
+.mh-cta:focus-visible::before {
+  transform: translateX(110%);
+}
+
+.mh-cta:active {
+  transform: translateY(0);
+  filter: brightness(0.98);
+  box-shadow:
+    inset 0 1px 0 rgba(243, 228, 205, 0.32),
+    0 6px 16px rgba(10, 4, 2, 0.45);
+}
+
+.mh-cta:focus-visible {
+  outline: 1.5px solid var(--mh-cream);
+  outline-offset: 5px;
+  border-color: rgba(243, 228, 205, 0.85);
+}
+
+/* Refined bottom-left scroll indicator */
+.mh-scroll {
+  position: absolute;
+  bottom: 30px;
+  left: clamp(28px, 6vw, 112px);
+  z-index: 3;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: rgba(243, 228, 205, 0.85);
+  min-width: 32px;
+  padding: 4px 0;
+  transition: color 0.3s ease;
+}
+
+.mh-scroll:hover {
+  color: var(--mh-cream);
+}
+
+.mh-scroll-mouse {
+  position: relative;
+  display: block;
+  width: 19px;
+  height: 30px;
+  border: 1px solid rgba(243, 228, 205, 0.62);
+  border-radius: 12px;
+}
+
+.mh-scroll-mouse i {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  width: 2.5px;
+  height: 5px;
+  margin-left: -1.25px;
+  border-radius: 2px;
+  background: var(--mh-copper);
+  animation: mh-wheel 2.4s ease-in-out infinite;
+}
+
+.mh-scroll-line {
+  display: block;
+  width: 1px;
+  height: 22px;
+  background: linear-gradient(to bottom, rgba(190, 133, 80, 0.78), transparent);
+}
+
+.mh-scroll-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Staggered cinematic entrance using individual transform properties (translate/rotate)
+   so they never conflict with parallax `transform: translate(...) rotate(...)`. */
+.mh-product {
+  animation: mh-bar-in 0.95s cubic-bezier(0.22, 0.7, 0.2, 1) 0.06s backwards;
+}
+
+.mh-product-shadow {
+  animation: mh-shadow-in 1.05s cubic-bezier(0.22, 0.7, 0.2, 1) 0.10s backwards;
+}
+
+.mh-square-one    { --enter-x: -10px; --enter-y: 14px; --enter-r: -4deg; animation: mh-piece-in 0.85s cubic-bezier(0.22, 0.7, 0.2, 1) 0.16s backwards; }
+.mh-hazelnuts-one { --enter-x:  10px; --enter-y: 12px; --enter-r:  3deg; animation: mh-piece-in 0.85s cubic-bezier(0.22, 0.7, 0.2, 1) 0.22s backwards; }
+.mh-shard-one     { --enter-x:  -8px; --enter-y: 10px; --enter-r: -3deg; animation: mh-piece-in 0.80s cubic-bezier(0.22, 0.7, 0.2, 1) 0.28s backwards; }
+.mh-pistachio-one { --enter-x:  -8px; --enter-y: 14px; --enter-r:  4deg; animation: mh-piece-in 0.85s cubic-bezier(0.22, 0.7, 0.2, 1) 0.34s backwards; }
+.mh-square-two    { --enter-x:  10px; --enter-y: 14px; --enter-r:  3deg; animation: mh-piece-in 0.85s cubic-bezier(0.22, 0.7, 0.2, 1) 0.38s backwards; }
+.mh-crumbs-one    { --enter-x:  -6px; --enter-y:  8px; --enter-r: -2deg; animation: mh-piece-in 0.75s cubic-bezier(0.22, 0.7, 0.2, 1) 0.42s backwards; }
+.mh-crumbs-two    { --enter-x:   6px; --enter-y:  8px; --enter-r:  2deg; animation: mh-piece-in 0.75s cubic-bezier(0.22, 0.7, 0.2, 1) 0.46s backwards; }
+
+.mh-copy h1 {
+  animation: mh-fade-up 0.85s cubic-bezier(0.22, 0.7, 0.2, 1) 0.12s backwards;
+}
+
+.mh-tagline {
+  animation: mh-fade-up 0.80s cubic-bezier(0.22, 0.7, 0.2, 1) 0.26s backwards;
+}
+
+.mh-cta {
+  animation: mh-fade-up 0.75s cubic-bezier(0.22, 0.7, 0.2, 1) 0.40s backwards;
+}
+
+.mh-scroll {
+  animation: mh-fade-up 0.70s cubic-bezier(0.22, 0.7, 0.2, 1) 0.56s backwards;
+}
+
+@keyframes mh-bar-in {
+  from { opacity: 0; translate: 0 22px; rotate: -2deg; }
+  to { opacity: 1; translate: 0 0; rotate: 0deg; }
+}
+
+@keyframes mh-shadow-in {
+  from { opacity: 0; translate: 0 12px; }
+  to { opacity: 0.65; translate: 0 0; }
+}
+
+@keyframes mh-piece-in {
+  from { opacity: 0; translate: var(--enter-x, 0px) var(--enter-y, 14px); rotate: var(--enter-r, 0deg); }
+  to { opacity: 1; translate: 0 0; rotate: 0deg; }
+}
+
+@keyframes mh-fade-up {
+  from { opacity: 0; translate: 0 16px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes mh-breathe {
+  from { opacity: 0.86; }
+  to { opacity: 1; }
+}
+
+@keyframes mh-wheel {
+  0%, 15% { transform: translateY(0); opacity: 1; }
+  70% { transform: translateY(9px); opacity: 0.15; }
+  100% { transform: translateY(0); opacity: 0; }
+}
+
+/* Medium desktop (1024px – 1199px) */
+@media (max-width: 1199px) and (min-width: 960px) {
+  .melora-hero {
+    --mh-nav-height: 96px;
+    padding-left: 5vw;
+    min-height: max(650px, 100svh);
+  }
+  .mh-copy {
+    width: 41vw;
+  }
+  .mh-copy h1 {
+    font-size: clamp(60px, 6.6vw, 96px);
+  }
+  .mh-product-stage {
+    left: 46%;
+    top: calc(var(--mh-nav-height) + 6px);
+    bottom: 24px;
+  }
+  .mh-product {
+    height: 82%;
+    max-width: 58%;
+    left: 48%;
+  }
+  .mh-square-one { left: 12%; }
+  .mh-shard-one { left: 9%; }
+  .mh-pistachio-one { left: 2%; }
+}
+
+/* Portrait tablet (761px – 959px) */
+@media (max-width: 959px) and (min-width: 761px) {
+  .melora-hero {
+    --mh-nav-height: 88px;
+    padding-left: 6%;
+    min-height: max(680px, 100svh);
+  }
+  .mh-copy {
+    width: 40vw;
+  }
+  .mh-copy h1 {
+    white-space: normal;
+    line-height: 0.88;
+    font-size: clamp(66px, 9.2vw, 98px);
+  }
+  .mh-copy h1 br {
+    display: inline;
+  }
+  .mh-product-stage {
+    left: 42%;
+    top: calc(var(--mh-nav-height) + 18px);
+    bottom: 42px;
+  }
+  .mh-product {
+    height: 60%;
+    max-width: 60%;
+    left: 49%;
+    top: 49%;
+  }
+  .mh-square-one { left: 13%; top: 30%; width: 14%; }
+  .mh-shard-one { left: 11%; top: 55%; width: 8%; }
+  .mh-pistachio-one { left: 5%; top: 74%; width: 12.5%; }
+  .mh-hazelnuts-one { left: 88%; top: 46%; width: 12.5%; }
+  .mh-square-two { left: 82%; top: 74%; width: 13.5%; }
+  .mh-silk-scrim {
+    background:
+      linear-gradient(to bottom, rgba(16, 7, 4, 0.42) 0%, transparent 22%),
+      linear-gradient(to right, rgba(16, 7, 4, 0.56) 0%, rgba(16, 7, 4, 0.25) 34%, transparent 56%);
+  }
+}
+
+/* Mobile (<= 760px): full-bleed seamless silk with art-directed cohesive bar cluster */
+@media (max-width: 760px) {
+  .melora-hero {
+    --mh-nav-height: 78px;
+    --mh-mobile-stage-h: clamp(324px, 47svh, 430px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-height: 100svh;
+    padding: calc(var(--mh-nav-height) + var(--mh-mobile-stage-h) + 10px) 24px 86px;
+  }
+  /* Silk remains full-bleed behind the entire hero section */
+  .mh-stage {
+    position: absolute;
+    inset: 0;
+  }
+  .mh-silk-fallback {
+    background-position: 65% 32%;
+    background-size: cover;
+    mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 68%);
+  }
+  .mh-product-stage {
+    position: absolute;
+    top: calc(var(--mh-nav-height) + 6px);
+    bottom: auto;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: var(--mh-mobile-stage-h);
+  }
+  /* Dominant centered focal point with balanced editorial angle */
+  .mh-product {
+    height: 89%;
+    max-width: 56%;
+    left: 50%;
+    top: 50%;
+    --angle: 11.5deg;
+  }
+  .mh-product-shadow {
+    top: 83%;
+    left: 28%;
+    width: 44%;
+    height: 10%;
+    opacity: 0.56;
+  }
+  /* Tight, cohesive asymmetric cluster orbiting the chocolate bar silhouette */
+  .mh-square-one    { left: 22%; top: 27%; width: 14.8%; --angle: -17deg; }
+  .mh-crumbs-one    { left: 27%; top: 41%; width: 5.5%;  --angle: 8deg; }
+  .mh-shard-one     { left: 21%; top: 55%; width: 8.6%;  --angle: 28deg; }
+  .mh-pistachio-one { left: 20%; top: 75%; width: 12.6%; --angle: -20deg; }
+  .mh-hazelnuts-one { left: 79%; top: 43%; width: 13.5%; --angle: 8deg; }
+  .mh-square-two    { left: 80%; top: 72%; width: 13.5%; --angle: 22deg; }
+  .mh-crumbs-two    { left: 69%; top: 83%; width: 6%;    --angle: -16deg; }
+
+  .mh-copy {
+    width: 100%;
+    padding: 4px 0 0;
+  }
+  .mh-copy h1 {
+    font-size: clamp(56px, 13.2vw, 88px);
+    line-height: 0.94;
+    white-space: nowrap;
+  }
+  .mh-copy h1 br {
+    display: none;
+  }
+  .mh-tagline {
+    font-size: clamp(24px, 6.4vw, 34px);
+    margin-top: 14px;
+  }
+  .mh-cta {
+    margin-top: 26px;
+    min-height: 46px;
+    padding: 0 30px;
+    font-size: 11px;
+  }
+  .mh-scroll {
+    left: 24px;
+    bottom: 20px;
+    flex-direction: row;
+    gap: 10px;
+  }
+  .mh-scroll-mouse {
+    width: 16px;
+    height: 25px;
+  }
+  .mh-scroll-line {
+    width: 24px;
+    height: 1px;
+    background: linear-gradient(to right, rgba(190, 133, 80, 0.78), transparent);
+  }
+  .mh-silk-scrim {
+    background: linear-gradient(to bottom, rgba(16, 7, 4, 0.46) 0%, transparent 18%);
+  }
+}
+
+/* Fine-tuned compact mobile (<= 420px: covers 320px, 375px, 390px) */
+@media (max-width: 420px) {
+  .melora-hero {
+    --mh-mobile-stage-h: clamp(296px, 44svh, 360px);
+    padding-bottom: 68px;
+  }
+  .mh-product {
+    height: 87%;
+    max-width: 55%;
+  }
+  .mh-square-one    { left: 23%; top: 27%; width: 15.5%; }
+  .mh-crumbs-one    { left: 27%; top: 41%; width: 5.8%; }
+  .mh-shard-one     { left: 22%; top: 55%; width: 8.8%; }
+  .mh-pistachio-one { left: 21%; top: 75%; width: 12.8%; }
+  .mh-hazelnuts-one { left: 78%; top: 43%; width: 14%; }
+  .mh-square-two    { left: 79%; top: 72%; width: 14%; }
+  .mh-crumbs-two    { left: 68%; top: 83%; width: 6.2%; }
+  .mh-copy h1 {
+    white-space: normal;
+    font-size: clamp(48px, 13.5vw, 62px);
+  }
+}
+
+/* Tightest small mobile (<= 340px: 320px viewport) */
+@media (max-width: 340px) {
+  .melora-hero {
+    --mh-mobile-stage-h: 286px;
+  }
+  .mh-square-one    { left: 21%; top: 27%; width: 16%; }
+  .mh-shard-one     { left: 20%; top: 55%; width: 9%; }
+  .mh-pistachio-one { left: 19%; top: 76%; width: 13.5%; }
+  .mh-hazelnuts-one { left: 80%; top: 43%; width: 14.5%; }
+  .mh-square-two    { left: 81%; top: 72%; width: 14.5%; }
+  .mh-crumbs-two    { left: 69%; top: 84%; width: 6.4%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .melora-hero *,
+  .melora-hero *::before,
+  .melora-hero *::after {
+    animation: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+}

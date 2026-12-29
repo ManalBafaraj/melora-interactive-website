@@ -1,0 +1,140 @@
+.our-story {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  color: #32180f;
+  background: #24140f;
+}
+
+.os-scene {
+  position: relative;
+  min-height: min(780px, 85vw);
+  background: #e4c9b5;
+}
+
+.os-melt {
+  position: absolute;
+  z-index: 3;
+  inset: -1px 0 auto;
+  height: clamp(100px, 10.5vw, 150px);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.os-melt img {
+  --drip-reveal: 100%;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  mask-image: linear-gradient(to bottom, #000 0%, #000 var(--drip-reveal), transparent calc(var(--drip-reveal) + 9px));
+  filter: drop-shadow(0 6px 6px rgba(58, 24, 13, .22));
+}
+
+.os-layout {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  max-width: 1700px;
+  min-height: min(780px, 85vw);
+  margin: 0 auto;
+  padding: clamp(155px, 12vw, 200px) clamp(30px, 5.3vw, 98px) clamp(85px, 8vw, 120px);
+}
+
+.os-copy { position: relative; width: 47%; align-self: center; }
+.os-label {
+  margin: 0 0 clamp(25px, 3vw, 46px);
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(10px, .85vw, 14px);
+  font-weight: 400;
+  letter-spacing: .38em;
+  text-transform: uppercase;
+}
+.os-heading {
+  margin: 0 0 clamp(30px, 3.6vw, 55px);
+  font-family: var(--font-cormorant), serif;
+  font-size: clamp(74px, 7.5vw, 139px);
+  font-weight: 400;
+  letter-spacing: -.057em;
+  line-height: .83;
+}
+.os-heading-line, .os-signoff-line { display: block; overflow: hidden; padding-bottom: .1em; margin-bottom: -.1em; }
+.os-heading-line > span, .os-signoff-line > span { display: block; width: max-content; max-width: 100%; }
+.os-description {
+  max-width: 420px;
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(13px, 1vw, 16px);
+  line-height: 1.95;
+  letter-spacing: -.01em;
+}
+.os-art {
+  position: absolute;
+  z-index: 1;
+  inset: 10% -18% 0 30%;
+  overflow: hidden;
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 25%),
+    linear-gradient(to bottom, transparent 0%, #000 7%);
+  mask-composite: intersect;
+}
+.os-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform-origin: 75% 55%;
+}
+
+.os-finale {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: clamp(300px, 32vw, 480px);
+  padding: 100px 24px 110px;
+  overflow: hidden;
+  color: var(--cream);
+  background: radial-gradient(ellipse 70% 100% at 50% 0%, #4d281c, #24140f 72%);
+}
+.os-signoff {
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-cormorant), serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(39px, 4.5vw, 76px);
+  line-height: 1.05;
+  letter-spacing: -.022em;
+}
+.os-signoff-line > span { width: auto; }
+
+@media (max-width: 1000px) {
+  .os-layout { padding-top: clamp(145px, 17vw, 180px); }
+  .os-copy { width: 49%; }
+  .os-heading { font-size: clamp(65px, 8.3vw, 90px); }
+  .os-art img { object-position: 60% center; }
+}
+
+@media (max-width: 700px) {
+  .os-scene { min-height: 0; }
+  .os-melt { height: clamp(85px, 22vw, 100px); }
+  .os-layout { display: flex; flex-direction: column; align-items: stretch; min-height: 0; padding: clamp(120px, 30vw, 145px) 7% 20px; }
+  .os-copy { width: 100%; }
+  .os-label { margin-bottom: 22px; font-size: 10px; }
+  .os-heading { font-size: clamp(65px, 13vw, 92px); margin-bottom: 24px; }
+  .os-description { max-width: 100%; font-size: 13px; line-height: 1.85; }
+  .os-art { position: relative; inset: auto; width: 100%; height: auto; aspect-ratio: 1672 / 941; margin-top: -5px; mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 100%); }
+  .os-art img { object-fit: cover; object-position: center; }
+  .os-finale { min-height: 285px; padding: 80px 20px 85px; }
+  .os-signoff { font-size: clamp(37px, 8vw, 54px); }
+}
+
+@media (max-width: 390px) {
+  .os-heading { font-size: 15vw; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .os-art img { transform: none !important; clip-path: none !important; }
+}

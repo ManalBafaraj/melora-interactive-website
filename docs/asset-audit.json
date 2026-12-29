@@ -1,0 +1,154 @@
+[
+  {
+    "source": "Melora image\\إزالة إسبريسو من غلاف الشوكولاتة الأول.png",
+    "src": "/images/gifting/gift-box-open.webp",
+    "width": 1671,
+    "height": 941,
+    "sourceBytes": 1519929,
+    "outputBytes": 114326,
+    "savedPercent": 92.5,
+    "sourceSha256": "efbd188504f209a01d4fead568e8e2a5295f4b6688113714c93c7c43cf60bb1d",
+    "sourceUnchanged": true,
+    "hasAlphaChannel": true,
+    "alpha": {
+      "transparent": 688616,
+      "partial": 881704,
+      "opaque": 2091,
+      "actuallyTransparent": true
+    },
+    "outputAlphaMatchesSource": true
+  },
+  {
+    "source": "Melora image\\شعار ميلورا الأنيق مع عبارة صُنعت لتذوب-2.png",
+    "src": "/images/brand/melora-logo-light.webp",
+    "width": 2172,
+    "height": 724,
+    "sourceBytes": 1653734,
+    "outputBytes": 482744,
+    "savedPercent": 70.8,
+    "sourceSha256": "41e22b6a49bd37e9bb124b776ed4738fa7a3a0f535630fd1b1ac95f55b2f10f0",
+    "sourceUnchanged": true,
+    "hasAlphaChannel": true,
+    "alpha": {
+      "transparent": 91621,
+      "partial": 1480504,
+      "opaque": 403,
+      "actuallyTransparent": true
+    },
+    "outputAlphaMatchesSource": true
+  },
+  {
+    "source": "Melora image\\شعار ميلورا العاجي الأنيق.png",
+    "src": "/images/brand/melora-logo-espresso.webp",
+    "width": 1672,
+    "height": 941,
+    "sourceBytes": 760460,
+    "outputBytes": 29172,
+    "savedPercent": 96.2,
+    "sourceSha256": "67c6febd51b1eb504bd301b4c783feb8c3baf76bbd4f2e85830393352b0a2935",
+    "sourceUnchanged": true,
+    "hasAlphaChannel": false,
+    "alpha": {
+      "transparent": 0,
+      "partial": 0,
+      "opaque": 1573352,
+      "actuallyTransparent": false
+    },
+    "outputAlphaMatchesSource": true
+  },
+  {
+    "source": "Melora image\\علبة شوكولاتة ميلورا بالشريط النحاسي.png",
+    "src": "/images/gifting/gift-box-closed.webp",
+    "width": 1752,
+    "height": 897,
+    "sourceBytes": 2303044,
+    "outputBytes": 226004,
+    "savedPercent": 90.2,
+    "sourceSha256": "603dff43f19df628d3c457e79adc914533c6ba23dd652ea0eca55adb926d32a5",
+    "sourceUnchanged": true,
+    "hasAlphaChannel": true,
+    "alpha": {
+      "transparent": 477467,
+      "partial": 1093614,
+      "opaque": 463,
+      "actuallyTransparent": true
+    },
+    "outputAlphaMatchesSource": true
+  },
+  {
+    "source": "Melora image\\غلاف شوكولاتة ميلورا الداكنة-1.png",
+    "src": "/images/products/dark-chocolate.webp",
+    "width": 1024,
+    "height": 1536,
+    "sourceBytes": 2579502,
+    "outputBytes": 243024,
+    "savedPercent": 90.6,
+    "sourceSha256": "aaf71e483e96915e922b13ab3fa9676a258dbaa6f21326f8e247e026589ad1c3",
+    "sourceUnchanged": true,
+    "hasAlphaChannel": true,
+    "alpha": {
+      "transparent": 520808,
+      "partial": 1052056,
+      "opaque": 0,
+      "actuallyTransparent": true
+    },
+    "outputAlphaMatchesSource": true
+  },
+  {
+    "source": "Melora image\\غلاف شوكولاتة ميلورا بالبندق تيراكوتا.png",
+    "src": "/images/products/hazelnut.webp",
+    "width": 1024,
+    "height": 1536,
+    "sourceBytes": 2970559,
+    "outputBytes": 335036,
+    "savedPercent": 88.7,
+    "sourceSha256": "56e661f842f8a9ee81a2ac1f7131aa109dff8a0fdbcb541d291571c4fc2bf1e9",
+    "sourceUnchanged": true,
+    "hasAlphaChannel": true,
+    "alpha": {
+      "transparent": 504469,
+      "partial": 1068395,
+      "opaque": 0,
+      "actuallyTransparent": true
+    },
+    "outputAlphaMatchesSource": true
+  },
+  {
+    "source": "Melora image\\غلاف لوح شوكولاتة ميلورا بالكراميل المملح-1.png",
+    "src": "/images/products/salted-caramel.webp",
+    "width": 1024,
+    "height": 1536,
+    "sourceBytes": 2861146,
+    "outputBytes": 316766,
+    "savedPercent": 88.9,
+    "sourceSha256": "2376098dc237702c000730c8bde6afaeb038bd250c3ce83bf75390cf8afba2c1",
+    "sourceUnchanged": true,
+    "hasAlphaChannel": true,
+    "alpha": {
+      "transparent": 469529,
+      "partial": 1103335,
+      "opaque": 0,
+      "actuallyTransparent": true
+    },
+    "outputAlphaMatchesSource": true
+  },
+  {
+    "source": "Melora image\\لوح شوكولاتة فستق بغلاف أخضر زيتوني-2.png",
+    "src": "/images/products/pistachio.webp",
+    "width": 1024,
+    "height": 1536,
+    "sourceBytes": 2599554,
+    "outputBytes": 276850,
+    "savedPercent": 89.4,
+    "sourceSha256": "f5f544b0cfa1a915def537d5c1ffdfa62feb8d15a23d9808b1b9e5c2898f5323",
+    "sourceUnchanged": true,
+    "hasAlphaChannel": true,
+    "alpha": {
+      "transparent": 563355,
+      "partial": 1009509,
+      "opaque": 0,
+      "actuallyTransparent": true
+    },
+    "outputAlphaMatchesSource": true
+  }
+]

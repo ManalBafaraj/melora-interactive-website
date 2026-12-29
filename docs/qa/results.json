@@ -1,0 +1,429 @@
+{
+  "results": [
+    {
+      "name": "desktop: hero title",
+      "passed": true
+    },
+    {
+      "name": "desktop: only hero section",
+      "passed": true
+    },
+    {
+      "name": "desktop: no placeholder media requests",
+      "passed": true
+    },
+    {
+      "name": "desktop: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "desktop: header and content do not overlap",
+      "passed": true
+    },
+    {
+      "name": "desktop: typography styles",
+      "passed": true
+    },
+    {
+      "name": "desktop: transparent initial header",
+      "passed": true
+    },
+    {
+      "name": "desktop: explore feedback",
+      "passed": true
+    },
+    {
+      "name": "desktop: five navigation links",
+      "passed": true
+    },
+    {
+      "name": "desktop: keyboard focus",
+      "passed": true
+    },
+    {
+      "name": "desktop: header darkens on scroll",
+      "passed": true
+    },
+    {
+      "name": "desktop: hero fades on scroll",
+      "passed": true
+    },
+    {
+      "name": "desktop: no runtime errors ",
+      "passed": true
+    },
+    {
+      "name": "desktop: all resources served locally",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: hero title",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: only hero section",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: no placeholder media requests",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: header and content do not overlap",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: typography styles",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: transparent initial header",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: explore feedback",
+      "passed": true
+    },
+    {
+      "name": "desktop: five navigation links",
+      "passed": true
+    },
+    {
+      "name": "desktop: keyboard focus",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: header darkens on scroll",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: hero fades on scroll",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: no runtime errors ",
+      "passed": true
+    },
+    {
+      "name": "medium-desktop: all resources served locally",
+      "passed": true
+    },
+    {
+      "name": "tablet: hero title",
+      "passed": true
+    },
+    {
+      "name": "tablet: only hero section",
+      "passed": true
+    },
+    {
+      "name": "tablet: no placeholder media requests",
+      "passed": true
+    },
+    {
+      "name": "tablet: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "tablet: header and content do not overlap",
+      "passed": true
+    },
+    {
+      "name": "tablet: typography styles",
+      "passed": true
+    },
+    {
+      "name": "tablet: transparent initial header",
+      "passed": true
+    },
+    {
+      "name": "tablet: explore feedback",
+      "passed": true
+    },
+    {
+      "name": "tablet: mobile menu opens",
+      "passed": true
+    },
+    {
+      "name": "tablet: menu expanded state",
+      "passed": true
+    },
+    {
+      "name": "tablet: modal focus is trapped",
+      "passed": true
+    },
+    {
+      "name": "tablet: Escape closes menu",
+      "passed": true
+    },
+    {
+      "name": "tablet: focus restored",
+      "passed": true
+    },
+    {
+      "name": "tablet: choosing link closes menu",
+      "passed": true
+    },
+    {
+      "name": "tablet: scroll unlocked",
+      "passed": true
+    },
+    {
+      "name": "tablet: header darkens on scroll",
+      "passed": true
+    },
+    {
+      "name": "tablet: hero fades on scroll",
+      "passed": true
+    },
+    {
+      "name": "tablet: no runtime errors ",
+      "passed": true
+    },
+    {
+      "name": "tablet: all resources served locally",
+      "passed": true
+    },
+    {
+      "name": "mobile: hero title",
+      "passed": true
+    },
+    {
+      "name": "mobile: only hero section",
+      "passed": true
+    },
+    {
+      "name": "mobile: no placeholder media requests",
+      "passed": true
+    },
+    {
+      "name": "mobile: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "mobile: header and content do not overlap",
+      "passed": true
+    },
+    {
+      "name": "mobile: typography styles",
+      "passed": true
+    },
+    {
+      "name": "mobile: transparent initial header",
+      "passed": true
+    },
+    {
+      "name": "mobile: explore feedback",
+      "passed": true
+    },
+    {
+      "name": "mobile: mobile menu opens",
+      "passed": true
+    },
+    {
+      "name": "mobile: menu expanded state",
+      "passed": true
+    },
+    {
+      "name": "mobile: modal focus is trapped",
+      "passed": true
+    },
+    {
+      "name": "mobile: Escape closes menu",
+      "passed": true
+    },
+    {
+      "name": "mobile: focus restored",
+      "passed": true
+    },
+    {
+      "name": "mobile: choosing link closes menu",
+      "passed": true
+    },
+    {
+      "name": "mobile: scroll unlocked",
+      "passed": true
+    },
+    {
+      "name": "mobile: header darkens on scroll",
+      "passed": true
+    },
+    {
+      "name": "mobile: hero fades on scroll",
+      "passed": true
+    },
+    {
+      "name": "mobile: no runtime errors ",
+      "passed": true
+    },
+    {
+      "name": "mobile: all resources served locally",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: hero title",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: only hero section",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: no placeholder media requests",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: header and content do not overlap",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: typography styles",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: transparent initial header",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: explore feedback",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: mobile menu opens",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: menu expanded state",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: modal focus is trapped",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: Escape closes menu",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: focus restored",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: choosing link closes menu",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: scroll unlocked",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: header darkens on scroll",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: hero fades on scroll",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: no runtime errors ",
+      "passed": true
+    },
+    {
+      "name": "small-mobile: all resources served locally",
+      "passed": true
+    },
+    {
+      "name": "landscape: hero title",
+      "passed": true
+    },
+    {
+      "name": "landscape: only hero section",
+      "passed": true
+    },
+    {
+      "name": "landscape: no placeholder media requests",
+      "passed": true
+    },
+    {
+      "name": "landscape: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "landscape: header and content do not overlap",
+      "passed": true
+    },
+    {
+      "name": "landscape: typography styles",
+      "passed": true
+    },
+    {
+      "name": "landscape: transparent initial header",
+      "passed": true
+    },
+    {
+      "name": "landscape: explore feedback",
+      "passed": true
+    },
+    {
+      "name": "landscape: mobile menu opens",
+      "passed": true
+    },
+    {
+      "name": "landscape: menu expanded state",
+      "passed": true
+    },
+    {
+      "name": "landscape: modal focus is trapped",
+      "passed": true
+    },
+    {
+      "name": "landscape: Escape closes menu",
+      "passed": true
+    },
+    {
+      "name": "landscape: focus restored",
+      "passed": true
+    },
+    {
+      "name": "landscape: choosing link closes menu",
+      "passed": true
+    },
+    {
+      "name": "landscape: scroll unlocked",
+      "passed": true
+    },
+    {
+      "name": "landscape: header darkens on scroll",
+      "passed": true
+    },
+    {
+      "name": "landscape: hero fades on scroll",
+      "passed": true
+    },
+    {
+      "name": "landscape: no runtime errors ",
+      "passed": true
+    },
+    {
+      "name": "landscape: all resources served locally",
+      "passed": true
+    },
+    {
+      "name": "reduced motion: content stays visible",
+      "passed": true
+    },
+    {
+      "name": "reduced motion: scroll indicator static",
+      "passed": true
+    }
+  ],
+  "failures": []
+}

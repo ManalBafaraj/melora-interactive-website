@@ -1,0 +1,135 @@
+{
+  "checks": [
+    {
+      "label": "desktop: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "label": "desktop: all story images loaded",
+      "passed": true,
+      "info": "3 imgs"
+    },
+    {
+      "label": "desktop: copy matches brief",
+      "passed": true
+    },
+    {
+      "label": "desktop: no runtime/network errors",
+      "passed": true
+    },
+    {
+      "label": "desktop: finale text visible",
+      "passed": true
+    },
+    {
+      "label": "tablet: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "label": "tablet: all story images loaded",
+      "passed": true,
+      "info": "3 imgs"
+    },
+    {
+      "label": "tablet: copy matches brief",
+      "passed": true
+    },
+    {
+      "label": "tablet: no runtime/network errors",
+      "passed": true
+    },
+    {
+      "label": "tablet: finale text visible",
+      "passed": true
+    },
+    {
+      "label": "mobile-430: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "label": "mobile-430: all story images loaded",
+      "passed": true,
+      "info": "3 imgs"
+    },
+    {
+      "label": "mobile-430: copy matches brief",
+      "passed": true
+    },
+    {
+      "label": "mobile-430: no runtime/network errors",
+      "passed": true
+    },
+    {
+      "label": "mobile-430: finale text visible",
+      "passed": true
+    },
+    {
+      "label": "mobile-390: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "label": "mobile-390: all story images loaded",
+      "passed": true,
+      "info": "3 imgs"
+    },
+    {
+      "label": "mobile-390: copy matches brief",
+      "passed": true
+    },
+    {
+      "label": "mobile-390: no runtime/network errors",
+      "passed": true
+    },
+    {
+      "label": "mobile-390: finale text visible",
+      "passed": true
+    },
+    {
+      "label": "mobile-375: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "label": "mobile-375: all story images loaded",
+      "passed": true,
+      "info": "3 imgs"
+    },
+    {
+      "label": "mobile-375: copy matches brief",
+      "passed": true
+    },
+    {
+      "label": "mobile-375: no runtime/network errors",
+      "passed": true
+    },
+    {
+      "label": "mobile-375: finale text visible",
+      "passed": true
+    },
+    {
+      "label": "mobile-320: no horizontal overflow",
+      "passed": true
+    },
+    {
+      "label": "mobile-320: all story images loaded",
+      "passed": true,
+      "info": "3 imgs"
+    },
+    {
+      "label": "mobile-320: copy matches brief",
+      "passed": true
+    },
+    {
+      "label": "mobile-320: no runtime/network errors",
+      "passed": true
+    },
+    {
+      "label": "mobile-320: finale text visible",
+      "passed": true
+    },
+    {
+      "label": "reduced motion: Our Story fully visible",
+      "passed": true
+    }
+  ],
+  "failures": []
+}
